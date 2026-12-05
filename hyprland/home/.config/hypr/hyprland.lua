@@ -10,11 +10,11 @@
 ------------------
 
 -- Laptop panel; 1.6 keeps the logical size integer (1600x1000)
--- auto-left: the panel stays left of the other monitor, whichever comes up first
+-- auto-right and auto-left: the panel stays right of the other monitor, whichever comes up first
 local panel = "eDP-1"
 local backlight = "/sys/class/backlight/intel_backlight/brightness"
-hl.monitor({ output = panel, mode = "2560x1600@180", position = "auto-left", scale = 1.6 })
-hl.monitor({ output = "", mode = "preferred", position = "auto", scale = "auto" })
+hl.monitor({ output = panel, mode = "2560x1600@180", position = "auto-right", scale = 1.6 })
+hl.monitor({ output = "", mode = "preferred", position = "auto-left", scale = "auto" })
 
 -- A closed lid only locks (logind HandleLidSwitch=lock). While another monitor runs, DPMS turns
 -- the panel dark; with the lid open or no other monitor left, it comes back on.
