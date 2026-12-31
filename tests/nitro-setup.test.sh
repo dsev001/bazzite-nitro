@@ -112,7 +112,7 @@ test_fresh_install() {
 	run_script
 	check "exit code 0" test "$RC" -eq 0
 	check "adds flathub remote" called "flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo"
-	check "adds flatpaks remote" called "flatpak remote-add --user --if-not-exists flatpaks https://francoism90.github.io/flatpaks/index.flatpakrepo"
+	check "adds flatpaks remote" called "flatpak remote-add --user --if-not-exists flatpaks https://dsev001.github.io/flatpaks/index.flatpakrepo"
 	check "installs Legcord" called "flatpak install --user -y --noninteractive flathub app.legcord.Legcord"
 	check "installs Spotify" called "flatpak install --user -y --noninteractive flathub com.spotify.Client"
 	check "installs KeePassXC" called "flatpak install --user -y --noninteractive flathub org.keepassxc.KeePassXC"
